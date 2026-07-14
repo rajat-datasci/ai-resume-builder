@@ -23,7 +23,6 @@ ai_resume_builder/
 ├── crew.py                    # Crew orchestration
 ├── job_search.py              # Phase 3 job search module (mock dataset)
 ├── requirements.txt
-├── .env
 ├── .env.example
 ├── README.md
 ├── inputs/
@@ -43,6 +42,7 @@ ai_resume_builder/
     │   └── index.css
     ├── index.html
     ├── vite.config.js
+    ├── package-lock.json
     └── package.json
 ```
 
