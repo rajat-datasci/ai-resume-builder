@@ -1,0 +1,37 @@
+Job Title: Junior Data Scientist / ML Engineer (Fresher)
+Company: TechNova Analytics Pvt. Ltd.
+Location: Delhi, India (Hybrid)
+
+ABOUT THE ROLE
+We are looking for a motivated fresher Data Scientist / ML Engineer to join our growing analytics
+team. You will work on building, evaluating, and deploying machine learning models to solve
+real business problems, and collaborate closely with senior data scientists and engineers.
+
+RESPONSIBILITIES
+- Build and evaluate machine learning models for classification, regression, and NLP tasks.
+- Perform exploratory data analysis and data preprocessing on large, messy datasets.
+- Deploy ML models into production using cloud platforms and lightweight web frameworks.
+- Collaborate with cross-functional teams to translate business problems into ML solutions.
+- Write clean, well-documented, and testable Python code.
+- Stay current with advances in machine learning and generative AI.
+
+REQUIRED SKILLS
+- Strong proficiency in Python and SQL.
+- Hands-on experience with Scikit-learn, Pandas, NumPy.
+- Understanding of machine learning fundamentals (classification, regression, evaluation metrics).
+- Experience with data visualization tools (Matplotlib, Seaborn, or similar).
+- Familiarity with version control (Git/GitHub).
+- Bachelor's degree in Computer Science, IT, or a related field.
+
+PREFERRED SKILLS
+- Experience with deep learning frameworks (TensorFlow or PyTorch).
+- Exposure to NLP or multilingual text processing.
+- Experience deploying models via Streamlit, Flask, or FastAPI.
+- Understanding of REST APIs.
+- Exposure to Generative AI / LLM-based tools (LangChain, CrewAI, prompt engineering).
+- Cloud platform experience (AWS, GCP, or Azure).
+
+QUALIFICATIONS
+- B.Tech / B.E. in Computer Science, IT, or related discipline.
+- 0-1 years of experience (freshers encouraged to apply).
+- Strong problem-solving skills and eagerness to learn.

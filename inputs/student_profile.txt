@@ -1,0 +1,48 @@
+Name: Aditya Verma
+Email: aditya.verma.cs@example.com
+Phone: +91-9123456789
+LinkedIn: linkedin.com/in/aditya-verma-cs
+GitHub: github.com/aditya-verma
+Location: Pune, India
+
+EDUCATION
+B.E. in Computer Science
+Pune Institute of Technology, 2021 - 2025
+CGPA: 8.9 / 10
+
+TECHNICAL SKILLS
+Languages: Java, Python, C++, SQL
+Web: React, Node.js, Express, MongoDB
+Tools: Docker, Git, AWS (EC2, S3), Postman
+Concepts: REST APIs, Microservices, System Design, Agile/Scrum
+
+PROJECTS
+1. E-Commerce Backend System
+   - Built a scalable REST API for an e-commerce platform using Node.js and Express.
+   - Designed MongoDB schemas handling 50,000+ product records.
+   - Implemented JWT-based authentication and role-based access control.
+   - Deployed on AWS EC2 with Docker containerization.
+
+2. Real-Time Chat Application
+   - Built a real-time messaging app using React, Socket.io, and Node.js.
+   - Supported 500+ concurrent users in load testing with sub-200ms message latency.
+   - Implemented end-to-end message encryption.
+
+3. Campus Event Management Platform
+   - Led a team of 4 to build a full-stack event management system for college fests.
+   - Used React frontend and Express/MongoDB backend.
+   - Adopted by the college for 3 major events, handling 2,000+ registrations.
+
+CERTIFICATIONS
+- AWS Certified Cloud Practitioner
+- Meta Backend Developer Professional Certificate (Coursera)
+
+INTERNSHIPS / EXPERIENCE
+- Software Engineering Intern, CodeStream Technologies (Summer 2024)
+  - Built internal tooling in Node.js used by 3 engineering teams.
+  - Reduced deployment time by 30% by improving CI/CD pipeline scripts.
+
+ACHIEVEMENTS
+- Ranked in top 5% of participants in a national-level hackathon (Smart India Hackathon, 2024).
+- Maintained CGPA of 8.9/10 across all semesters.
+- Led a 4-member team to deliver a production-used campus platform.
